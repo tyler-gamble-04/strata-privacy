@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STRATA by Southern Summit Games</title>
+<meta name="description" content="STRATA is a virtual reality digging game for Meta Quest by Southern Summit Games.">
+<style>
+  :root {
+    --bg: #f6f1e9;
+    --surface: #ffffff;
+    --text: #2a211a;
+    --muted: #6b5d50;
+    --accent: #b5632d;
+    --border: #e3d8c9;
+    --band-1: #d9c3a0;
+    --band-2: #c49a6c;
+    --band-3: #a5714a;
+    --band-4: #7c5236;
+    --band-5: #553826;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17120e;
+      --surface: #211a14;
+      --text: #f1e8dc;
+      --muted: #b5a593;
+      --accent: #e08a50;
+      --border: #3a2f25;
+      --band-1: #4a3828;
+      --band-2: #3d2d20;
+      --band-3: #31241a;
+      --band-4: #261c14;
+      --band-5: #1c150f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--accent); }
+
+  .hero {
+    text-align: center;
+    padding: 56px 16px 0;
+  }
+  .logo {
+    width: 96px;
+    height: 96px;
+    color: var(--text);
+  }
+  .studio {
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 24px 0 8px;
+    font-size: clamp(3rem, 14vw, 6rem);
+    line-height: 1;
+    letter-spacing: 0.18em;
+    padding-left: 0.18em; /* balance the trailing letter-spacing */
+  }
+  .tagline {
+    margin: 0 auto;
+    max-width: 30ch;
+    color: var(--muted);
+    font-size: 1.15rem;
+  }
+
+  /* layered "strata" bands under the title */
+  .layers { margin-top: 40px; }
+  .layers div { height: 18px; }
+  .layers div:nth-child(1) { background: var(--band-1); }
+  .layers div:nth-child(2) { background: var(--band-2); height: 26px; }
+  .layers div:nth-child(3) { background: var(--band-3); height: 14px; }
+  .layers div:nth-child(4) { background: var(--band-4); height: 30px; }
+  .layers div:nth-child(5) { background: var(--band-5); height: 22px; }
+
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 16px 24px;
+  }
+  section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 20px;
+  }
+  h2 { margin: 0 0 8px; font-size: 1.2rem; }
+  section p { margin: 0 0 8px; }
+  section p:last-child { margin-bottom: 0; }
+
+  footer {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 8px 16px 48px;
+    color: var(--muted);
+    font-size: 0.9rem;
+    text-align: center;
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="logo" viewBox="0 0 128 128" role="img" aria-label="Southern Summit Games logo">
+    <defs>
+      <clipPath id="inner"><circle cx="63.75" cy="63.6" r="57.9"/></clipPath>
+      <mask id="snow"><rect x="0" y="0" width="128" height="128" fill="#fff"/><polygon fill="#000" points="78.60,81.20 83.80,88.00 76.60,96.20 77.60,90.60 73.60,91.00 77.80,81.80"/></mask>
+    </defs>
+    <g fill="currentColor">
+      <g clip-path="url(#inner)"><polygon mask="url(#snow)" points="-5.00,78.60 19.30,68.20 25.80,74.20 41.60,54.30 49.50,65.30 54.50,73.30 58.70,78.40 63.70,85.80 67.80,91.40 78.70,73.30 89.30,84.00 100.60,95.40 106.50,101.60 140.00,104.00 140.00,140.00 25.00,140.00 40.00,115.80 53.40,98.60 50.50,91.00 48.80,84.00 46.60,78.60 38.20,85.60 39.00,78.60 40.50,65.40 29.60,78.60 19.40,92.00 19.40,78.60"/></g>
+      <polygon points="68.09,34.29 65.40,32.80 62.71,34.29 64.20,31.60 62.71,28.91 65.40,30.40 68.09,28.91 66.60,31.60"/><polygon points="87.29,31.69 84.60,30.20 81.91,31.69 83.40,29.00 81.91,26.31 84.60,27.80 87.29,26.31 85.80,29.00"/><polygon points="93.00,46.00 90.60,44.80 88.20,46.00 89.40,43.60 88.20,41.20 90.60,42.40 93.00,41.20 91.80,43.60"/><polygon points="66.15,57.75 63.60,56.40 61.05,57.75 62.40,55.20 61.05,52.65 63.60,54.00 66.15,52.65 64.80,55.20"/>
+    </g>
+    <circle cx="63.75" cy="63.6" r="59.40" fill="none" stroke="currentColor" stroke-width="7.00"/>
+  </svg>
+  <p class="studio">Southern Summit Games</p>
+  <h1>STRATA</h1>
+  <p class="tagline">Dig with your own hands and uncover the relics of ancient worlds.</p>
+  <div class="layers" aria-hidden="true"><div></div><div></div><div></div><div></div><div></div></div>
+</header>
+
+<main>
+  <section>
+    <h2>About the game</h2>
+    <p>Strata is a mixed-reality archaeology game that can be picked up and put down whenever, allowing players to make progress at their own pace.</p>
+    <p>Players dig through the ground with their fingers, pull out buried pieces, and work out how they fit back together to rebuild ancient structures. Each restored structure unlocks props to decorate the world with, and trays help players organize their pieces.</p>
+    <p>Much like a jigsaw in the living room that you chip away at every now and then, players can spend as little or as much time as they like rebuilding ancient ruins, with their progress saved between sessions.</p>
+    <p>By using passthrough, Strata doesn’t take the player’s full attention, so it’s easy to play in shared spaces like the living room or on the bus. Players don’t need to set aside time to play. They can simply come back to their excavation whenever they have a spare moment.</p>
+  </section>
+
+  <section>
+    <h2>Platform</h2>
+    <p>Meta Quest, available on the Meta Horizon Store.</p>
+  </section>
+
+  <section>
+    <h2>Contact &amp; support</h2>
+    <p>Questions, feedback or bug reports? Email us at <a href="mailto:SouthernSummitGames@gmail.com">SouthernSummitGames@gmail.com</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Southern Summit Games &middot; <a href="privacy-policy.html">Privacy Policy</a></p>
+</footer>
+
+</body>
+</html>
